@@ -1,0 +1,7 @@
+UTC 2026-11-27T22:57:05.165126+00:00
+CWD work/vp-vnp-audit/kernel-export
+COMMAND ["python3", "${AUDIT_ROOT}/isolated.py", "offline", "${AUDIT_ROOT}/nanoda/target/release/nanoda_bin", "replay-config.json"]
+uid 501 mode offline
+
+EXIT_CODE 0
+ELAPSED_SECONDS 84.329

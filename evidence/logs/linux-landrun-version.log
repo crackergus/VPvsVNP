@@ -1,0 +1,8 @@
+UTC 2026-11-27T22:05:34.298144+00:00
+UID 501
+CWD ${LINUX_WORK}
+COMMAND ["${LINUX_WORK}/tools/bin/landrun", "--version"]
+landrun version 0.1.18
+
+EXIT_CODE 0
+ELAPSED_SECONDS 0.007

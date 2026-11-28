@@ -1,0 +1,30 @@
+UTC 2026-11-27T21:56:36.874223+00:00
+UID 501
+CWD ${LINUX_WORK}/formal-math/vp-vnp
+COMMAND ["lake", "build"]
+warning: mathlib: repository '${LINUX_WORK}/formal-math/vp-vnp/.lake/packages/mathlib' has local changes
+✔ [8705/8709] Built Statement (37s)
+⚠ [8707/8709] Built Challenge (10s)
+warning: Challenge.lean:17:8: declaration uses `sorry`
+warning: Challenge.lean:20:8: declaration uses `sorry`
+warning: Challenge.lean:23:8: declaration uses `sorry`
+warning: Challenge.lean:26:8: declaration uses `sorry`
+warning: Challenge.lean:29:8: declaration uses `sorry`
+✔ [8709/8725] Built NS1.Machine (10s)
+✔ [8710/8725] Built NS1.Budget (9.5s)
+✔ [8711/8725] Built NS1.Finite (7.1s)
+✔ [8712/8725] Built NS1.Interp (9.9s)
+✔ [8713/8725] Built NS1.Eval (6.7s)
+✔ [8714/8725] Built NS1.EvalThm (11s)
+✔ [8715/8725] Built NS1.Postpone (8.6s)
+✔ [8716/8725] Built NS1.Guess (10s)
+✔ [8717/8725] Built NS1.Step (8.8s)
+✔ [8718/8725] Built NS1.Accel (7.5s)
+✔ [8719/8725] Built Paper.Postpone (8.3s)
+✔ [8720/8725] Built NS1.Scale (7.0s)
+✔ [8721/8725] Built NS1.Diag (9.3s)
+✔ [8722/8725] Built NS1.Main (12s)
+✔ [8723/8729] Built Paper.Next (15s)
+
+EXIT_CODE -15
+ELAPSED_SECONDS 221.459

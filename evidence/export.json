@@ -1,0 +1,8 @@
+{
+  "uncompressed_bytes": 620809074,
+  "sha256": "f91fad1529c43b69b7e87e1c1d79093b0ec0595d561a615fcdbbca47e652cd3b",
+  "captured_utc": "2026-11-27T22:51:46.462312+00:00",
+  "asset": "vp-vnp-solution.ndjson.gz",
+  "compression": "gzip",
+  "release_tag": "reproduction-2026-11-27"
+}

@@ -1,0 +1,8 @@
+UTC 2026-11-27T22:01:00.253075+00:00
+UID 501
+CWD ${LINUX_WORK}
+COMMAND ["go", "version"]
+go version go1.27.4 linux/arm64
+
+EXIT_CODE 0
+ELAPSED_SECONDS 0.055

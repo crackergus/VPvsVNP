@@ -1,0 +1,10 @@
+UTC 2026-11-27T22:24:20.810586+00:00
+UID 501
+CWD ${AUDIT_ROOT}/controls
+COMMAND ["${LINUX_WORK}/nanoda/target/release/nanoda_bin", "${AUDIT_ROOT}/controls/positive.json"]
+Checked 4 declarations with no typechecker errors, 1 pretty printer errors: [
+    "Unable to print axioms",
+]
+
+EXIT_CODE 0
+ELAPSED_SECONDS 0.011

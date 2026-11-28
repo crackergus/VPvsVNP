@@ -1,0 +1,8 @@
+UTC 2026-11-27T21:59:34.092679+00:00
+CWD work/vp-vnp-audit
+COMMAND ["python3", "vm.py", "colima", "ssh", "--profile", "vpvnp", "--", "python3", "-c", "import pathlib,json,hashlib,subprocess; e=pathlib.Path(\"${AUDIT_ROOT}\"); b=pathlib.Path(\"${LINUX_WORK}/formal-math/vp-vnp/.lake/packages\"); data=json.loads((e/\"dependency-source-sha256.json\").read_text()); bad=[f for f,h in data.items() if not (b/f).is_file() or hashlib.sha256((b/f).read_bytes()).hexdigest()!=h]; print(\"Dependency files checked:\",len(data),\"mismatches:\",bad); assert not bad; print(subprocess.check_output([\"git\",\"-C\",str(b/\"mathlib\"),\"status\",\"--porcelain\"],text=True))"]
+Dependency files checked: 9844 mismatches: []
+
+
+EXIT_CODE 0
+ELAPSED_SECONDS 2.577

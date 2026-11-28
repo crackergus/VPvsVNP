@@ -1,0 +1,8 @@
+{
+  "filename": "vp-vnp-solution.ndjson.gz",
+  "compressed_bytes": 100069628,
+  "compressed_sha256": "1847a7feaa820d4fbaac82deb16a32f6245d92fd610922b501543c2bd4c0a139",
+  "uncompressed_bytes": 620809074,
+  "uncompressed_sha256": "f91fad1529c43b69b7e87e1c1d79093b0ec0595d561a615fcdbbca47e652cd3b",
+  "release_tag": "reproduction-2026-11-27"
+}

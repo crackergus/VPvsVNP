@@ -1,0 +1,10 @@
+UTC 2026-11-27T22:24:22.798869+00:00
+UID 501
+CWD ${AUDIT_ROOT}/controls
+COMMAND ["${LINUX_WORK}/nanoda/target/release/nanoda_bin", "${AUDIT_ROOT}/controls/negative.json"]
+Error: export file declares unpermitted axiom "sorryAx"
+
+run with `-h` or `--help` for help
+
+EXIT_CODE 1
+ELAPSED_SECONDS 0.018

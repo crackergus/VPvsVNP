@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.verification-tools/
+.verification-logs/
+release-assets/
+*.gz
+*.zip
+solution.ndjson
+*.olean
+*.olean.*

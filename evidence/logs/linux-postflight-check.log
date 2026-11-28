@@ -1,0 +1,7 @@
+UTC 2026-11-27T22:54:08.343264+00:00
+CWD work/vp-vnp-audit
+COMMAND ["python3", "vm.py", "colima", "ssh", "--profile", "vpvnp", "--", "python3", "${AUDIT_ROOT}/linux_stage.py", "postflight"]
+Postflight verified source immutability, commits and compiled artifact hashes
+
+EXIT_CODE 0
+ELAPSED_SECONDS 4.622

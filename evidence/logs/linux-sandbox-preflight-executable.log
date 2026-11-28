@@ -1,0 +1,16 @@
+UTC 2026-11-27T22:09:20.312642+00:00
+CWD work/vp-vnp-audit
+COMMAND ["python3", "vm.py", "colima", "ssh", "--profile", "vpvnp", "--", "sudo", "-n", "systemd-run", "--uid=501", "--gid=1000", "--wait", "--pipe", "--collect", "-p", "RestrictAddressFamilies=~AF_UNIX", "/usr/bin/python3", "-c", "import os,socket,subprocess; print(\"UID\",os.getuid(),flush=True); assert os.getuid()==501; p=subprocess.run([\"${LINUX_WORK}/tools/bin/landrun\",\"--best-effort\",\"--ro\",\"/\",\"--rw\",\"/dev\",\"-ldd\",\"-add-exec\",\"--\",\"/usr/bin/true\"]); print(\"LANDRUN_EXIT\",p.returncode,flush=True); assert p.returncode==0\ntry: socket.socket(socket.AF_UNIX)\nexcept OSError as e: print(\"AF_UNIX_BLOCKED\",str(e),flush=True)\nelse: raise RuntimeError(\"AF_UNIX was not blocked\")"]
+Running as unit: ${TRANSIENT_UNIT}
+UID 501
+LANDRUN_EXIT 0
+AF_UNIX_BLOCKED [Errno 97] Address family not supported by protocol
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 62ms
+CPU time consumed: 50ms
+Memory peak: 3.6M
+Memory swap peak: 0B
+
+EXIT_CODE 0
+ELAPSED_SECONDS 0.791

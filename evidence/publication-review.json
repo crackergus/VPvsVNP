@@ -1,0 +1,11 @@
+{
+  "prepared_date": "2026-11-28",
+  "repository": "https://github.com/crackergus/VPvsVNP",
+  "known_private_marker_screen": "passed",
+  "email_candidate_screen": "passed",
+  "proof_export_byte_identity": "passed",
+  "local_links": "passed",
+  "public_log_count": 19,
+  "screening_limit": "Automated screening is not a universal secret detector.",
+  "original_private_archive_included": false
+}

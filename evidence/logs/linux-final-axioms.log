@@ -1,0 +1,12 @@
+UTC 2026-11-27T22:47:10.447602+00:00
+UID 501
+CWD ${LINUX_WORK}/formal-math/vp-vnp
+COMMAND ["lake", "env", "lean", "scripts/PrintAxioms.lean"]
+'Solution.mainTheorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.mainTheoremApprox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.separationClosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Solution.permanent_over_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+EXIT_CODE 0
+ELAPSED_SECONDS 9.442

@@ -1,0 +1,14 @@
+{
+  "repository": "https://github.com/openai/math",
+  "commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "files": {
+    "lean/lean-toolchain": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+    "lean/ComparatorChallenges/VPVNP.lean": "61ec766b6419dbfd942001c29aa2756aab4d8290a6fedaaa46637eb297d2eb98",
+    "lean/ComparatorChallenges/VPVNP.json": "ca61b859dc82d64386fd93e27b8b335b30906129dba8c04938d47761efafcd87",
+    "lean/OAI/Computability/VPVNP/ClassSeparation.lean": "00840d6c82d4bf7f578f1766d3e153a401a3146ee60f355dbee8f185b8669c68",
+    "lean/OAI/Computability/VPVNP/Classes.lean": "20b50c79608b46dcf18bef4088c769ff71fe0ab0c5a51873a95fe816f0979c08",
+    "preprints/VP-and-VNP-are-different-November-23-2026/README.md": "e6e7e516a88076a2b85916a65bd7003fa87d4e1476e5e970b8e52e86f2f65b1c",
+    "preprints/VP-and-VNP-are-different-November-23-2026/build/Paper.tex": "e67f1b60486ed577d96f99277db328b55c0e4284f93c7a99a13bc03eff9841c2",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  }
+}

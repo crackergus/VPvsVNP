@@ -1,0 +1,21 @@
+UTC 2026-11-27T22:02:12.243862+00:00
+UID 501
+CWD ${LINUX_WORK}/comparator
+COMMAND ["lake", "build", "comparator"]
+✔ [1/4] Built Comparator.Util (3.6s)
+✔ [5/16] Built Export.Parse (4.1s)
+✔ [6/16] Built Comparator.Util:c.o (524ms)
+✔ [7/16] Built Export.Parse:c.o (3.8s)
+✔ [8/16] Built Comparator.Axioms (1.4s)
+✔ [9/16] Built Comparator.Axioms:c.o (346ms)
+✔ [10/16] Built Comparator.Compare (950ms)
+✔ [11/16] Built Comparator.Compare:c.o (509ms)
+✔ [12/16] Built Comparator (632ms)
+✔ [13/16] Built Comparator:c.o (89ms)
+✔ [14/16] Built Main (11s)
+✔ [15/16] Built Main:c.o (1.0s)
+✔ [16/16] Built comparator:exe (3.7s)
+Build completed successfully (16 jobs).
+
+EXIT_CODE 0
+ELAPSED_SECONDS 33.234

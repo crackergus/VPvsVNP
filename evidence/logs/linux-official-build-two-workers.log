@@ -1,0 +1,799 @@
+UTC 2026-11-27T22:00:36.534405+00:00
+UID 501
+CWD ${LINUX_WORK}/formal-math/vp-vnp
+COMMAND ["lake", "build"]
+✔ [8705/8783] Built Nc.Cat.Len (34s)
+⚠ [8706/8783] Built Nc.Flag.Len (34s)
+warning: Nc/Flag/Len.lean:41:64: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Nc/Flag/Len.lean:42:5: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Nc/Flag/Len.lean:89:0: automatically included section variable(s) unused in theorem `Nc.Flag.dg_empty`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Nc/Flag/Len.lean:92:0: automatically included section variable(s) unused in theorem `Nc.Flag.dg_union`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [8707/8783] Built Nc.LowDegree (12s)
+✔ [8708/8783] Built Nc.Cat.Core (13s)
+✔ [8709/8783] Built Nc.PermPad (9.0s)
+✔ [8710/8783] Built Nc.PermCoeff (9.0s)
+✔ [8711/8783] Built Ov.Core.Tensor (8.9s)
+✔ [8716/8783] Built Nc.Cross.Meix (9.1s)
+✔ [8717/8784] Built Nc.Cross.Split (12s)
+✔ [8718/8786] Built Ov.Duality.Abstract (11s)
+✔ [8719/8786] Built Nc.Cat.Space (26s)
+✔ [8720/8786] Built Nc.Flag.Para (27s)
+✔ [8721/8786] Built Nc.Cat.Prod (65s)
+✔ [8722/8786] Built Nc.Cat.Mean (65s)
+✔ [8723/8786] Built Ov.Duality.PreSpec (13s)
+⚠ [8724/8786] Replayed Challenge
+warning: Challenge.lean:17:8: declaration uses `sorry`
+warning: Challenge.lean:20:8: declaration uses `sorry`
+warning: Challenge.lean:23:8: declaration uses `sorry`
+warning: Challenge.lean:26:8: declaration uses `sorry`
+warning: Challenge.lean:29:8: declaration uses `sorry`
+✔ [8727/8786] Built Nc.PermGrid (14s)
+✔ [8728/8786] Built Ov.Core.Basic (12s)
+✔ [8729/8787] Built Nc.Cross.Near (12s)
+✔ [8730/8787] Built Ov.Duality.Cert (13s)
+✔ [8731/8787] Built Nc.CaseI.Multi (13s)
+✔ [8732/8789] Built Nc.Final.CClasses (12s)
+✔ [8733/8789] Built Nc.Flag.Transversal (12s)
+✔ [8734/8789] Built Nc.Cat.Window (20s)
+✔ [8735/8789] Built Paper.Toolkit (27s)
+✔ [8737/8789] Built Nc.PermSum (25s)
+✔ [8738/8789] Built Nc.Cat.Length (36s)
+✔ [8739/8789] Built Ov.Core.Equi (16s)
+✔ [8740/8789] Built Nc.Cross.Psi (15s)
+✔ [8741/8789] Built Nc.Cross.Count (13s)
+✔ [8742/8789] Built Nc.CaseI.Geo (11s)
+✔ [8743/8789] Built Nc.CaseI.Fkl (12s)
+✔ [8745/8789] Built Nc.Flag.Exchange (12s)
+✔ [8746/8789] Built Ov.Duality.Minimal (13s)
+✔ [8747/8789] Built Nc.PermValiant (14s)
+✔ [8748/8789] Built Ov.Core.Spec (11s)
+✔ [8749/8789] Built Ov.Core.Network (12s)
+✔ [8751/8789] Built Nc.Cross.Inv (12s)
+✔ [8752/8789] Built Nc.Cross.One (12s)
+✔ [8753/8789] Built Nc.Rate.Defs (10s)
+✔ [8754/8789] Built Paper.States (15s)
+✔ [8755/8789] Built Nc.Price.Cover (16s)
+✔ [8757/8789] Built Ov.Core.Unit (16s)
+✔ [8758/8789] Built Nc.Cross.Ident (13s)
+✔ [8759/8789] Built Nc.WidePerm (10s)
+✔ [8761/8790] Built Nc.Hc.Segments (13s)
+✔ [8762/8790] Built Paper.Tensors (11s)
+✔ [8763/8790] Built Nc.Cross.Data (13s)
+✔ [8764/8790] Built Paper.Identity (16s)
+✔ [8766/8790] Built Nc.Hc.Grid (12s)
+✔ [8767/8790] Built Ov.Core.Wire (9.7s)
+✔ [8768/8790] Built Nc.Flag.Act (23s)
+✔ [8770/8790] Built Paper.Gauges (16s)
+✔ [8771/8790] Built Paper.Grids (20s)
+✔ [8773/8795] Built Nc.Price.Basic (10s)
+✔ [8774/8795] Built Nc.Flag.Cases (9.4s)
+✔ [8776/8799] Built Paper.Extension (12s)
+✔ [8777/8799] Built Nc.Tower.UT (11s)
+⚠ [8780/8803] Built Nc.Flag.Blow (13s)
+warning: Nc/Flag/Blow.lean:22:0: automatically included section variable(s) unused in theorem `Nc.Flag.inc_t_mul`:
+  [Fintype μ]
+  [Fintype κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype μ] [Fintype κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Nc/Flag/Blow.lean:26:0: automatically included section variable(s) unused in theorem `Nc.Flag.inc_mul_diag`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Nc/Flag/Blow.lean:31:13: This simp argument is unused:
+  ite_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [one_mul, zero_mul, mul_ite, mul_one, mul_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Nc/Flag/Blow.lean:31:22: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ite_mul, zero_mul, mul_ite, mul_one, mul_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Nc/Flag/Blow.lean:31:31: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ite_mul, one_mul, mul_ite, mul_one, mul_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Nc/Flag/Blow.lean:56:0: automatically included section variable(s) unused in theorem `Nc.Flag.blow_add`:
+  [DecidableEq μ]
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq μ] [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [8782/8803] Built Nc.Flag.Rank (11s)
+✔ [8783/8803] Built Paper.Prices (14s)
+✔ [8784/8803] Built Nc.Flag.Num (12s)
+⚠ [8785/8803] Built Nc.Flag.Uni (13s)
+warning: Nc/Flag/Uni.lean:127:10: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Nc/Flag/Uni.lean:130:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Nc/Flag/Uni.lean:141:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Nc/Flag/Uni.lean:227:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Nc/Flag/Uni.lean:247:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+✔ [8786/8803] Built Nc.Price.Network (10s)
+✔ [8787/8803] Built Paper.NoAcc (22s)
+✔ [8788/8803] Built Nc.Price.Cross (17s)
+⚠ [8789/8803] Built Nc.Flag.Words (16s)
+warning: Nc/Flag/Words.lean:36:28: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_apply, Ne.symm h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Nc/Flag/Words.lean:46:28: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_apply, Ne.symm h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Nc/Flag/Words.lean:61:12: This simp argument is unused:
+  lo_ne_hi'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [f2_add_self, (lo_ne_hi' j).symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Nc/Flag/Words.lean:63:13: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h, Ne.symm h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Nc/Flag/Words.lean:210:9: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Nc/Flag/Words.lean:210:11: Variable name `j` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _j
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Nc/Flag/Words.lean:210:58: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8790/8803] Built Nc.Flag.Block (13s)
+✔ [8791/8810] Built Nc.CaseI.Lower (20s)
+⚠ [8792/8810] Built Nc.Flag.Walk (12s)
+warning: Nc/Flag/Walk.lean:186:32: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.one_apply, lo, hi, Fin.ext_iff, this]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [8793/8810] Built Paper.Crossing (31s)
+⚠ [8794/8810] Built Nc.Tow.Defs (11s)
+warning: Nc/Tow/Defs.lean:53:14: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8795/8810] Built Nc.Tower.Ring (14s)
+✔ [8796/8814] Built Nc.Flag.Window (13s)
+✔ [8797/8814] Built Paper.Means (24s)
+✔ [8798/8814] Built Nc.Tower.Grp (13s)
+✔ [8799/8814] Built Nc.Flag.Avg (17s)
+✔ [8800/8814] Built Paper.Fan (26s)
+✔ [8801/8814] Built Nc.Tower.Layer (18s)
+✔ [8802/8814] Built Nc.Flag.Main (17s)
+✔ [8803/8814] Built Paper.Curvature (23s)
+✔ [8804/8814] Built Nc.Tower.Words (16s)
+✔ [8805/8814] Built Nc.Tower.Chain (17s)
+✔ [8806/8814] Built Paper.Alternative (23s)
+✔ [8807/8814] Built Nc.Tower.Diam (22s)
+✔ [8808/8814] Built Nc.Tower.Coord (17s)
+✔ [8809/8814] Built Paper.Lengths (15s)
+✔ [8810/8814] Built Nc.Tower.Base (12s)
+✔ [8811/8822] Built Nc.Vp.Gen (10s)
+✔ [8812/8823] Built Nc.Tower.Inst (15s)
+✔ [8813/8823] Built Nc.Tape.Rep (15s)
+✔ [8814/8827] Built Nc.Tape.Refine (13s)
+✔ [8815/8827] Built Nc.Cut.Units (14s)
+✔ [8816/8828] Built Nc.Tower.Tower (17s)
+✔ [8817/8832] Built Nc.Cut.Play (11s)
+✔ [8818/8833] Built Nc.Tape.Rat (13s)
+✔ [8819/8834] Built Nc.Plus.UnitBits (10s)
+✔ [8820/8834] Built Nc.Cut.Groups (13s)
+✔ [8821/8840] Built Nc.Tape.Hat (18s)
+⚠ [8822/8840] Built Nc.Tow.Load (19s)
+warning: Nc/Tow/Load.lean:189:55: Variable name `hf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8823/8840] Built Nc.Tape.Loop (15s)
+✔ [8824/8840] Built Nc.Price.Law (15s)
+✔ [8825/8840] Built Nc.Tape.Task (16s)
+✔ [8826/8840] Built Nc.Price.LawF (16s)
+✔ [8827/8842] Built Nc.Tape.Run (14s)
+✔ [8828/8848] Built Nc.Price.Norm (14s)
+⚠ [8829/8848] Built Nc.Cut.Blocks (18s)
+warning: Nc/Cut/Blocks.lean:159:4: Unused tactic linter: `congr 2` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [8830/8848] Built Nc.RunWord (17s)
+✔ [8831/8848] Built Nc.Cut.Defs (12s)
+✔ [8832/8848] Built Nc.FinDom (16s)
+✔ [8833/8848] Built Nc.Cut.Codes (14s)
+✔ [8834/8848] Built Nc.RunGood (16s)
+✔ [8835/8848] Built Nc.Cut.Rows (14s)
+✔ [8836/8848] Built Nc.RunSum (22s)
+✔ [8837/8848] Built Nc.Cut.StartA (16s)
+✔ [8838/8848] Built Nc.RunPerm (17s)
+✔ [8839/8848] Built Nc.Cut.StartB (19s)
+✔ [8840/8848] Built Nc.RunOne (21s)
+✔ [8841/8848] Built Nc.G.Defs (25s)
+✔ [8842/8853] Built Nc.RunMn (26s)
+⚠ [8843/8857] Built Nc.Tow.Relay (27s)
+warning: Nc/Tow/Relay.lean:24:29: Variable name `e` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _e
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Nc/Tow/Relay.lean:25:11: Variable name `ν` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ν
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Nc/Tow/Relay.lean:56:49: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [relTab, Fin.isValue, dite_true, one_ne_zero, dite_false, reduceDIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Nc/Tow/Relay.lean:56:83: This simp argument is unused:
+  reduceDIte
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [relTab, Fin.isValue, dite_true, if_true, one_ne_zero, dite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [8844/8859] Built Nc.Sort.Runs (25s)
+✔ [8845/8859] Built Nc.Tow.FromPrice (14s)
+✔ [8846/8863] Built Nc.Sort.Radix (12s)
+✔ [8847/8863] Built Nc.Sort.Words (10s)
+✔ [8848/8864] Built Nc.Sort.RunVal (12s)
+✔ [8849/8864] Built Nc.Uni.PM (14s)
+✔ [8850/8864] Built Nc.Vp.Main (15s)
+✔ [8851/8864] Built Nc.Uni.Bin (15s)
+✔ [8852/8864] Built Nc.Uni.Alpha (18s)
+✔ [8853/8864] Built Paper.Flat (30s)
+✔ [8854/8864] Built Nc.Uni.SortU (33s)
+⚠ [8855/8874] Built Paper.CircuitPhi (23s)
+warning: Paper/CircuitPhi.lean:149:64: Variable name `hN` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hN
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Paper/CircuitPhi.lean:230:58: This simp argument is unused:
+  not_isEmpty_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [withInputs, fdLits, Finset.univ_eq_empty_iff, this]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Paper/CircuitPhi.lean:230:75: This simp argument is unused:
+  this
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [withInputs, fdLits, Finset.univ_eq_empty_iff, not_isEmpty_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [8856/8874] Built Nc.Uni.CmpU (28s)
+✔ [8857/8874] Built Nc.Uni.Rules (28s)
+✔ [8858/8874] Built Nc.Tape.ProgRun (24s)
+✔ [8859/8874] Built Nc.Uni.SpecU (22s)
+✔ [8860/8874] Built Nc.Uni.Det (24s)
+✔ [8861/8874] Built Nc.Uni.SpecU2 (23s)
+✔ [8862/8874] Built Nc.Uni.EvalU (29s)
+✔ [8863/8874] Built Nc.Uni.EvThm (30s)
+✔ [8864/8874] Built Nc.Uni.EvThm2 (35s)
+✔ [8865/8874] Built Nc.Uni.Prog (109s)
+✔ [8866/8874] Built Nc.Uni.EvThm3 (20s)
+✔ [8867/8881] Built Nc.Uni.TopU (13s)
+✔ [8868/8881] Built Nc.Uni.Vals (14s)
+✔ [8869/8882] Built Nc.Uni.Trace (12s)
+✔ [8870/8882] Built NS1.Comp (12s)
+✔ [8871/8882] Built Nc.Uni.Exist (10s)
+✔ [8872/8882] Built Nc.Uni.LenU (11s)
+✔ [8873/8882] Built Nc.Grp.Steps (10s)
+✔ [8874/8882] Built NS1.Lists (11s)
+✔ [8875/8886] Built NS1.Util (11s)
+✔ [8876/8890] Built Nc.Uni.Bounds (12s)
+✔ [8877/8897] Built NS1.Deal (10s)
+✔ [8878/8897] Built Nc.G.Contract (10s)
+✔ [8879/8897] Built Nc.Cut.Exact (14s)
+✔ [8880/8898] Built Paper.UniversalSteps (15s)
+⚠ [8881/8898] Built NS1.DSteps (14s)
+warning: NS1/DSteps.lean:179:16: This simp argument is unused:
+  DStep.tree
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [num]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NS1/DSteps.lean:271:63: This simp argument is unused:
+  and_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [reduceCtorEq, false_and, and_false, true_and, Tree.cons.injEq] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NS1/DSteps.lean:271:73: This simp argument is unused:
+  Tree.cons.injEq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [reduceCtorEq, false_and, and_false, true_and, and_true] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NS1/DSteps.lean:404:53: This simp argument is unused:
+  Tm.tree
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [num]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NS1/DSteps.lean:428:55: This simp argument is unused:
+  Tm.tree
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [num]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NS1/DSteps.lean:429:18: This simp argument is unused:
+  Tm.tree
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [num]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NS1/DSteps.lean:429:81: This simp argument is unused:
+  Tm.tree
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [num]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NS1/DSteps.lean:436:55: This simp argument is unused:
+  Tm.tree
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [num]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NS1/DSteps.lean:437:18: This simp argument is unused:
+  Tm.tree
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [num]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NS1/DSteps.lean:437:81: This simp argument is unused:
+  Tm.tree
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [num]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [8882/8900] Built Nc.G.Move (13s)
+✔ [8883/8903] Built Nc.Cut.Slp (9.8s)
+✔ [8884/8903] Built NS1.Picks (11s)
+✔ [8885/8903] Built NS1.Compose (11s)
+✔ [8886/8903] Built Nc.G.PlayThm (19s)
+✔ [8887/8903] Built NS1.Parts (19s)
+✔ [8888/8903] Built Nc.Dl.Names (19s)
+✔ [8889/8905] Built Nc.G.Start (23s)
+✔ [8890/8905] Built Nc.Acc.CompK (20s)
+✔ [8891/8912] Built Nc.G.Exact (15s)
+✔ [8892/8912] Built Nc.Acc.Trie (18s)
+✔ [8893/8912] Built Nc.Dl.Facts (15s)
+✔ [8894/8912] Built Nc.Grp.GrpSteps (16s)
+✔ [8895/8916] Built Nc.Grp.Script (15s)
+✔ [8896/8916] Built Nc.Acc.Line (16s)
+✔ [8897/8916] Built Nc.Dl.Tab (17s)
+✔ [8898/8916] Built Paper.LowDegChains (17s)
+✔ [8899/8916] Built Nc.End.Run (15s)
+✔ [8900/8919] Built Nc.Acc.LowDeg (15s)
+✔ [8901/8919] Built Nc.Dl.Phases (15s)
+✔ [8902/8919] Built Paper.Groups (28s)
+✔ [8903/8919] Built Nc.Acc.Loop (19s)
+✔ [8904/8919] Built Nc.Tow.FromPriceK (17s)
+✔ [8905/8919] Built Nc.Dl.Run (19s)
+✔ [8906/8919] Built Nc.Acc.Prog (21s)
+✔ [8907/8919] Built Nc.Dl.Run2 (16s)
+✔ [8908/8919] Built Paper.Laws (30s)
+✔ [8909/8919] Built Nc.Acc.Main (17s)
+✔ [8910/8919] Built Nc.Dl.Scr (17s)
+✔ [8911/8919] Built Paper.LowDeg (14s)
+✔ [8912/8919] Built Nc.End.Thm (15s)
+✔ [8913/8921] Built Nc.End.PermThm (14s)
+✔ [8914/8921] Built Nc.Dl.Total (15s)
+✔ [8915/8921] Built Nc.SlpCalc (15s)
+✔ [8916/8921] Built Nc.Dl.DealThm (19s)
+✔ [8917/8927] Built Nc.Tow.Slp0 (18s)
+✔ [8918/8927] Built Nc.Tow.Path (16s)
+⚠ [8919/8927] Built Nc.Dl.Cut (30s)
+warning: Nc/Dl/Cut.lean:153:64: Variable name `hnl` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hnl
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Nc/Dl/Cut.lean:153:86: Variable name `hnub` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hnub
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8920/8933] Built Nc.Tow.Rank (16s)
+⚠ [8921/8933] Built Nc.Tow.Net (17s)
+warning: Nc/Tow/Net.lean:303:6: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8922/8933] Built Paper.Universal (16s)
+⚠ [8923/8933] Built Nc.Tow.Flow (17s)
+warning: Nc/Tow/Flow.lean:256:17: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Nc/Tow/Flow.lean:256:30: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Nc/Tow/Flow.lean:298:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [8924/8937] Built Nc.Tow.Load2 (11s)
+warning: Nc/Tow/Load2.lean:22:20: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Nc/Tow/Load2.lean:22:33: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Nc/Tow/Load2.lean:329:19: This simp argument is unused:
+  inpR_mid
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [tgM] at hν
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Nc/Tow/Load2.lean:352:21: This simp argument is unused:
+  inpR_mid
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [tgM] at hν
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Nc/Tow/Load2.lean:370:21: This simp argument is unused:
+  inpR_mid
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [tgM] at hν
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Nc/Tow/Load2.lean:391:19: This simp argument is unused:
+  inpR_mid
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [tgM] at hν
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [8925/8937] Built Paper.Circuit (15s)
+⚠ [8926/8937] Built Nc.Tow.Ends (12s)
+warning: Nc/Tow/Ends.lean:43:26: This simp argument is unused:
+  Prod.map
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Sym2.map_mk] at this
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Nc/Tow/Ends.lean:79:13: This simp argument is unused:
+  Prod.map
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h1, h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Nc/Tow/Ends.lean:120:34: This simp argument is unused:
+  Prod.map
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Sym2.map_mk] at h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Nc/Tow/Ends.lean:154:28: This simp argument is unused:
+  Prod.map
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Sym2.map_mk] at h4
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [8927/8937] Built Nc.Tow.Load3 (11s)
+⚠ [8928/8937] Built Nc.Tow.Plan (12s)
+warning: Nc/Tow/Plan.lean:75:79: Variable name `u` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _u
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Nc/Tow/Plan.lean:75:81: Variable name `v` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _v
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8929/8941] Built Nc.Tow.Load0 (13s)
+⚠ [8930/8941] Built Nc.Tow.Ok (11s)
+warning: Nc/Tow/Ok.lean:121:14: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Nc/Tow/Ok.lean:121:16: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Nc/Tow/Ok.lean:245:15: This simp argument is unused:
+  Prod.map
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Pl.pt_base]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Nc/Tow/Ok.lean:272:42: This simp argument is unused:
+  Prod.map
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [inpZ, hT, pr, Sym2.map_mk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [8931/8943] Built Nc.Tow.Slp1 (14s)
+✔ [8932/8944] Built Nc.Tow.Load4 (13s)
+✔ [8933/8944] Built Nc.Tow.Slp2 (18s)
+✔ [8934/8944] Built Nc.Tow.Cap (18s)
+✔ [8935/8944] Built Nc.Tow.Tree (12s)
+✔ [8936/8944] Built Nc.Tow.Cards (14s)
+✔ [8937/8944] Built Nc.Tow.Slp3 (22s)
+✔ [8938/8944] Built Nc.Tow.CapOk (11s)
+✔ [8939/8944] Built Nc.Tow.Slp5 (10s)
+✔ [8940/8944] Built Nc.Tow.EndA (12s)
+✔ [8941/8947] Built Nc.Tow.EndB (13s)
+✔ [8942/8951] Built Nc.Tow.EndC (11s)
+✔ [8943/8955] Built Nc.Tow.Slp4 (33s)
+✔ [8944/8956] Built Nc.Tow.Ever1 (13s)
+✔ [8945/8956] Built Nc.G.RouteFacts (15s)
+⚠ [8946/8956] Built Nc.Tow.PlaceE (13s)
+warning: Nc/Tow/PlaceE.lean:23:7: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Nc/Tow/PlaceE.lean:23:9: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8947/8958] Built Paper.Runnet (11s)
+⚠ [8948/8961] Built Nc.Tow.Ever2 (16s)
+warning: Nc/Tow/Ever2.lean:75:19: This simp argument is unused:
+  inpR_mid
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [tgM] at hν
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8949/8962] Built Paper.Heavy (13s)
+warning: Paper/Heavy.lean:143:57: Variable name `hM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Paper/Heavy.lean:143:70: Variable name `hY` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hY
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8950/8962] Built Nc.Tow.Ever3 (13s)
+✔ [8951/8962] Built Nc.Plus.Interface (11s)
+✔ [8952/8962] Built Paper.HeavyProg (12s)
+✔ [8953/8962] Built Nc.Dl.Last (13s)
+✔ [8954/8962] Built Nc.Tow.Ever4 (11s)
+✔ [8955/8968] Built Nc.Dl.Cost (12s)
+✔ [8956/8968] Built Nc.Tow.Ever6 (12s)
+✔ [8957/8968] Built Nc.Dl.Code (15s)
+✔ [8958/8969] Built Nc.Dl.Bd1 (18s)
+✔ [8959/8970] Built Nc.Tow.Ever7 (16s)
+✔ [8960/8970] Built Nc.Dl.Bd2 (15s)
+✔ [8961/8970] Built Nc.Dl.Bd3 (14s)
+✔ [8962/8970] Built Nc.Dl.SizeDeal (18s)
+✔ [8963/8970] Built Nc.Tow.Cst (19s)
+✔ [8964/8970] Built Nc.Dl.SizeScript (20s)
+✔ [8965/8970] Built Paper.Tower (14s)
+✔ [8966/8970] Built Nc.Dl.Does (34s)
+✔ [8967/8971] Built Paper.Tree (33s)
+⚠ [8968/8971] Built Nc.Dl.Num0 (36s)
+warning: Nc/Dl/Num0.lean:57:8: exponent 300 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: Nc/Dl/Num0.lean:60:34: exponent 300 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: Nc/Dl/Num0.lean:75:53: exponent 261 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+✔ [8969/8975] Built Nc.Grp.PutDef (17s)
+✔ [8970/8982] Built Nc.Grp.Lang (14s)
+✔ [8971/8983] Built Nc.Grp.Trans (15s)
+✔ [8972/8983] Built Nc.Grp.Seg (16s)
+✔ [8973/8983] Built Nc.Grp.Put (17s)
+⚠ [8974/8986] Built Paper.Pieces (102s)
+warning: Paper/Pieces.lean:34:12: Variable name `E` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _E
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8975/8992] Built Nc.Grp.Role (17s)
+✔ [8976/8992] Built Nc.Grp.SegSum (15s)
+✔ [8977/8998] Built Nc.Grp.PutSum (15s)
+✔ [8978/9001] Built Nc.Grp.RoleProg (17s)
+✔ [8979/9001] Built Nc.Grp.GrpVal (21s)
+✔ [8980/9001] Built Nc.Cut.Facts (18s)
+✔ [8981/9001] Built Nc.Grp.Base (17s)
+⚠ [8982/9003] Built NS1.OneCut (28s)
+warning: NS1/OneCut.lean:194:12: Unused tactic linter: `congr 2` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [8983/9006] Built Nc.Grp.BaseProg (22s)
+✔ [8984/9006] Built Nc.Price.BorderSum (22s)
+✔ [8985/9006] Built Nc.Grp.SumSim (22s)
+✔ [8986/9008] Built Nc.Grp.Pack (23s)
+✔ [8987/9008] Built Nc.Price.Hyper (19s)
+✔ [8988/9010] Built Nc.Price.BorderFew (27s)
+✔ [8989/9010] Built Nc.Grp.SumRole (21s)
+✔ [8990/9010] Built Nc.Grp.SumSeg (17s)
+✔ [8991/9011] Built Nc.Grp.GroupProg (23s)
+✔ [8992/9011] Built Nc.Hc.Vnp (20s)
+✔ [8993/9011] Built Nc.CaseI.Cube (19s)
+✔ [8994/9011] Built Nc.CaseI.Hub (15s)
+✔ [8995/9011] Built Nc.Grp.SumPut (13s)
+✔ [8996/9011] Built Nc.Grp.GrpTime (22s)
+✔ [8997/9011] Built Nc.Dl.Inst (19s)
+✔ [8998/9011] Built Paper.HcGrid (14s)
+✔ [8999/9011] Built Paper.Ryser (14s)
+✔ [9000/9015] Built Nc.Grp.SumBase (14s)
+✔ [9001/9015] Built Paper.Convex (16s)
+✔ [9002/9015] Built Nc.Rate.Truncate (13s)
+⚠ [9003/9015] Built Nc.Grp.StepBase (16s)
+warning: Nc/Grp/StepBase.lean:228:18: Variable name `hub` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hub
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [9004/9015] Built Nc.Rate.Transfer (14s)
+✔ [9005/9015] Built Nc.Grp.StepRole (13s)
+✔ [9006/9015] Built Paper.Transfer (16s)
+✔ [9007/9024] Built Nc.Grp.Group (16s)
+✔ [9008/9026] Built NS1.ApproxOrd (15s)
+✔ [9009/9026] Built NS1.ApproxAdd (15s)
+✔ [9010/9030] Built NS1.ApproxRound (15s)
+✔ [9012/9032] Built Nc.Grp.Facts (15s)
+✔ [9013/9032] Built NS1.ApproxScale (14s)
+✔ [9014/9032] Built Nc.Rate.Circuit (15s)
+✔ [9015/9032] Built Nc.Grp.GroupThm (13s)
+✔ [9016/9032] Built NS1.ApproxExtract (13s)
+✔ [9017/9032] Built NS1.ApproxBack (16s)
+⚠ [9018/9032] Built Nc.Dl.GrpCost (35s)
+warning: Nc/Dl/GrpCost.lean:51:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Nc/Dl/GrpCost.lean:111:20: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Nc/Dl/GrpCost.lean:111:20: Unused tactic linter: `congr 1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [9019/9032] Built Paper.ApproxRound (19s)
+✔ [9020/9032] Built NS1.ApproxMain (16s)
+✔ [9021/9032] Built Nc.Acc.ApproxMain (18s)
+✔ [9022/9032] Built Paper.Cuts (36s)
+✔ [9023/9032] Built Nc.End.ApproxThm (18s)
+✔ [9024/9032] Built Paper.Scales (18s)
+✔ [9025/9032] Built Paper.ApproxScales (24s)
+✔ [9026/9032] Built Paper.Rate (27s)
+✔ [9027/9032] Built Paper.Fields (15s)
+✔ [9028/9032] Built Paper.Approximate (17s)
+✔ [9029/9032] Built Paper (11s)
+✔ [9031/9032] Built Solution (12s)
+Build completed successfully (9032 jobs).
+
+EXIT_CODE 0
+ELAPSED_SECONDS 2793.888

@@ -1,0 +1,24 @@
+{
+  "run_date_utc": "2026-11-27",
+  "host": {
+    "os": "macOS 27.2.1",
+    "architecture": "arm64"
+  },
+  "guest": {
+    "os": "Ubuntu 24.04.4 LTS",
+    "kernel": "6.8.0-117-generic",
+    "architecture": "aarch64",
+    "vcpus": 4,
+    "ram_gib": 8,
+    "swap_gib": 4,
+    "execution": "non-root"
+  },
+  "proof_toolchain": "leanprover/lean4:v4.33.1",
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "comparator_toolchain": "leanprover/lean4:v4.34.0-rc1",
+  "rust": "1.100.1",
+  "go": "1.27.4",
+  "elan": "4.2.3",
+  "jq": "1.8.2",
+  "isolation": "Dedicated local VM; upstream Landrun best-effort plus systemd AF_UNIX restriction; native Nanoda under macOS offline sandbox"
+}
